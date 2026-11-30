@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Birinchi Saytim</title>
+    <style>
+        /* Umumiy sozlamalar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Yuqori menyu (Header) */
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Asosiy banner (Hero section) */
+        .hero {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #c0392b;
+        }
+
+        /* Xizmatlar yoki bo'limlar (Cards) */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+            color: #2c3e50;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #3498db;
+        }
+
+        /* Pastki qism (Footer) */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Yuqori menyu -->
+    <header>
+        <h1>MeningSaytim</h1>
+        <nav>
+            <ul>
+                <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+                <li><a href="#xizmatlar">Xizmatlar</a></li>
+                <li><a href="#aloqa">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Asosiy qism -->
+    <section class="hero" id="bosh-sahifa">
+        <h2>Saytimizga xush kelibsiz!</h2>
+        <p>Bu yerda siz o'zingizning loyihangiz, biznesingiz yoki shaxsiy blogingiz haqida qisqacha ma'lumot yozishingiz mumkin.</p>
+        <a href="#xizmatlar" class="btn">Batafsil ma'lumot</a>
+    </section>
+
+    <!-- Kartochkalar bo'limi -->
+    <section class="container" id="xizmatlar">
+        <h2 class="section-title">Bizning yo'nalishlar</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Veb-dizayn</h3>
+                <p>Zamonaviy va foydalanuvchilar uchun qulay sayt dizaynlarini yaratamiz.</p>
+            </div>
+            <div class="card">
+                <h3>Dasturlash</h3>
+                <p>Tezkor va xavfsiz veb-ilovalarni ishlab chiqish xizmati.</p>
+            </div>
+            <div class="card">
+                <h3>Qo'llab-quvvatlash</h3>
+                <p>Loyihangizni doimiy ravishda texnik nazorat qilish va yangilab borish.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pastki qism -->
+    <footer id="aloqa">
+        <p>Bog'lanish uchun: info@meningsaytim.uz | Tel: +998 90 123 45 67</p>
+        <p>&copy; 2026 Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
